@@ -1,0 +1,1130 @@
+{
+  "spec_version": "1.0.0",
+  "hash_suite": 1,
+  "note": "Permanently retained external BitTorrent producer fixtures (libtorrent-rasterbar + transmission-create).",
+  "payload_root_name": "arbiv-bt-ext",
+  "fixtures": [
+    {
+      "id": "lt_v1_unaligned",
+      "producer": "libtorrent-rasterbar 2.1.3.0",
+      "kind": "v1",
+      "single_file": false,
+      "private": false,
+      "metainfo_only_capable": false,
+      "piece_length": 32768,
+      "torrent_bytes_hex": "64383a616e6e6f756e636532363a7564703a2f2f747261636b65722e6578616d706c653a3639363931333a6372656174696f6e2064617465693137393833383537393365343a696e666f64353a66696c65736c64363a6c656e677468693530303065343a706174686c31323a615f7072656669782e62696e656564363a6c656e677468693065343a706174686c393a656d7074792e62696e656564343a61747472313a78363a6c656e67746869313765343a706174686c333a737562383a6e6f74652e747874656564363a6c656e67746869373030303065343a706174686c373a6269672e62696e656565343a6e616d6531323a61726269762d62742d65787431323a7069656365206c656e67746869333237363865363a70696563657336303a1005279c191137fa630a6926e1a9bffcc2cfd3a92d4d0ca614b89809aaff48a3b03bfb714cd7ca8ebee74659436e6253200de965347f023f9a6480606565",
+      "manifest_id": "d3d2add0bbe35bdff053671729da8e8eac7ab6628d7423b528f6fb8406891f79",
+      "content_root": "9accfbcc6eb28b148d45c57f5d9aa3d66bbf6fbb9b7f8378dfb199f58018a3d1",
+      "struct_root": "83c1b271875ab21f9233bb05b7fe4856fd65e9a26cde73d127e605f0c2c8b8fc",
+      "big_file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+      "plans": {
+        "leaf0": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 5017,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 5017
+              }
+            ]
+          },
+          "info_hash_v1": "6a531437ff8f7ec6578cfd56a61b916bf079a4c9"
+        },
+        "leaf4": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 9481,
+                "slice_start": 5017,
+                "slice_end": 9481
+              }
+            ]
+          },
+          "info_hash_v1": "6a531437ff8f7ec6578cfd56a61b916bf079a4c9"
+        },
+        "all5": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 5017,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 9481,
+                "slice_start": 0,
+                "slice_end": 9481
+              }
+            ]
+          },
+          "info_hash_v1": "6a531437ff8f7ec6578cfd56a61b916bf079a4c9"
+        }
+      },
+      "info_hash_v1": "6a531437ff8f7ec6578cfd56a61b916bf079a4c9"
+    },
+    {
+      "id": "lt_v2_64k",
+      "producer": "libtorrent-rasterbar 2.1.3.0",
+      "kind": "v2",
+      "single_file": false,
+      "private": false,
+      "metainfo_only_capable": false,
+      "piece_length": 65536,
+      "torrent_bytes_hex": "64383a616e6e6f756e636532363a7564703a2f2f747261636b65722e6578616d706c653a3639363931333a6372656174696f6e2064617465693137393833383537393365343a696e666f64393a66696c6520747265656431323a615f7072656669782e62696e64303a64363a6c656e67746869353030306531313a70696563657320726f6f7433323afd1436275dd2e88e049c3b3b38dbfc624c2f8c151bf6418e2e568df322b1fc216565373a6269672e62696e64303a64363a6c656e6774686937303030306531313a70696563657320726f6f7433323a41b926eaafd4bf2b0519968895119709aa885dd1af5e15b9450cd0481154c3606565393a656d7074792e62696e64303a64363a6c656e6774686930656565333a73756264383a6e6f74652e74787464303a64343a61747472313a78363a6c656e6774686931376531313a70696563657320726f6f7433323acbb5db08d67e61ebb8819d5faf5fa1263949053eaf664ed4d8be4c3af18434d26565656531323a6d6574612076657273696f6e693265343a6e616d6531323a61726269762d62742d65787431323a7069656365206c656e677468693635353336656531323a7069656365206c61796572736433323a41b926eaafd4bf2b0519968895119709aa885dd1af5e15b9450cd0481154c36036343ae610851c36a563bc802c0f83041a54611e11451ce172410999d20c955d7c0a64a89770e909f7139a82393eac04510fff7eb78affe573c224f920fd50f99ac6f46565",
+      "manifest_id": "d3d2add0bbe35bdff053671729da8e8eac7ab6628d7423b528f6fb8406891f79",
+      "content_root": "9accfbcc6eb28b148d45c57f5d9aa3d66bbf6fbb9b7f8378dfb199f58018a3d1",
+      "struct_root": "83c1b271875ab21f9233bb05b7fe4856fd65e9a26cde73d127e605f0c2c8b8fc",
+      "big_file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+      "plans": {
+        "leaf0": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ]
+          },
+          "info_hash_v2": "2930a2e9caf25e39c83a32ea9e1f15cc48046bc2a8e1c5d75a8ab1b226066a07"
+        },
+        "leaf4": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v2": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v2": "2930a2e9caf25e39c83a32ea9e1f15cc48046bc2a8e1c5d75a8ab1b226066a07"
+        },
+        "all5": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 32768,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 49152,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v2": "2930a2e9caf25e39c83a32ea9e1f15cc48046bc2a8e1c5d75a8ab1b226066a07"
+        }
+      },
+      "info_hash_v2": "2930a2e9caf25e39c83a32ea9e1f15cc48046bc2a8e1c5d75a8ab1b226066a07"
+    },
+    {
+      "id": "lt_v2_16k",
+      "producer": "libtorrent-rasterbar 2.1.3.0",
+      "kind": "v2",
+      "single_file": false,
+      "private": false,
+      "metainfo_only_capable": true,
+      "piece_length": 16384,
+      "torrent_bytes_hex": "64383a616e6e6f756e636532363a7564703a2f2f747261636b65722e6578616d706c653a3639363931333a6372656174696f6e2064617465693137393833383537393365343a696e666f64393a66696c6520747265656431323a615f7072656669782e62696e64303a64363a6c656e67746869353030306531313a70696563657320726f6f7433323afd1436275dd2e88e049c3b3b38dbfc624c2f8c151bf6418e2e568df322b1fc216565373a6269672e62696e64303a64363a6c656e6774686937303030306531313a70696563657320726f6f7433323a41b926eaafd4bf2b0519968895119709aa885dd1af5e15b9450cd0481154c3606565393a656d7074792e62696e64303a64363a6c656e6774686930656565333a73756264383a6e6f74652e74787464303a64343a61747472313a78363a6c656e6774686931376531313a70696563657320726f6f7433323acbb5db08d67e61ebb8819d5faf5fa1263949053eaf664ed4d8be4c3af18434d26565656531323a6d6574612076657273696f6e693265343a6e616d6531323a61726269762d62742d65787431323a7069656365206c656e677468693136333834656531323a7069656365206c61796572736433323a41b926eaafd4bf2b0519968895119709aa885dd1af5e15b9450cd0481154c3603136303a3e2940176a2e2ff15403217462625c80949c1589415ecd70bef434a2662374d63e2940176a2e2ff15403217462625c80949c1589415ecd70bef434a2662374d63e2940176a2e2ff15403217462625c80949c1589415ecd70bef434a2662374d63e2940176a2e2ff15403217462625c80949c1589415ecd70bef434a2662374d65153a06f4102fc7769700453bdcbf9fbcbadf0abdfd7dda21401368f5729c4ba6565",
+      "manifest_id": "d3d2add0bbe35bdff053671729da8e8eac7ab6628d7423b528f6fb8406891f79",
+      "content_root": "9accfbcc6eb28b148d45c57f5d9aa3d66bbf6fbb9b7f8378dfb199f58018a3d1",
+      "struct_root": "83c1b271875ab21f9233bb05b7fe4856fd65e9a26cde73d127e605f0c2c8b8fc",
+      "big_file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+      "plans": {
+        "leaf0": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ]
+          },
+          "info_hash_v2": "3a878bc0b2c4a2d2324c8e566f4f6349ffa543a306d4e3c82d35fc2595003c7a"
+        },
+        "leaf4": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v2": [
+              {
+                "piece_index": 5,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v2": "3a878bc0b2c4a2d2324c8e566f4f6349ffa543a306d4e3c82d35fc2595003c7a"
+        },
+        "all5": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 3,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 4,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 5,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v2": "3a878bc0b2c4a2d2324c8e566f4f6349ffa543a306d4e3c82d35fc2595003c7a"
+        }
+      },
+      "info_hash_v2": "3a878bc0b2c4a2d2324c8e566f4f6349ffa543a306d4e3c82d35fc2595003c7a"
+    },
+    {
+      "id": "lt_hybrid_64k",
+      "producer": "libtorrent-rasterbar 2.1.3.0",
+      "kind": "hybrid",
+      "single_file": false,
+      "private": false,
+      "metainfo_only_capable": false,
+      "piece_length": 65536,
+      "torrent_bytes_hex": "64383a616e6e6f756e636532363a7564703a2f2f747261636b65722e6578616d706c653a3639363931333a6372656174696f6e2064617465693137393833383537393365343a696e666f64393a66696c6520747265656431323a615f7072656669782e62696e64303a64363a6c656e67746869353030306531313a70696563657320726f6f7433323afd1436275dd2e88e049c3b3b38dbfc624c2f8c151bf6418e2e568df322b1fc216565373a6269672e62696e64303a64363a6c656e6774686937303030306531313a70696563657320726f6f7433323a41b926eaafd4bf2b0519968895119709aa885dd1af5e15b9450cd0481154c3606565393a656d7074792e62696e64303a64363a6c656e6774686930656565333a73756264383a6e6f74652e74787464303a64343a61747472313a78363a6c656e6774686931376531313a70696563657320726f6f7433323acbb5db08d67e61ebb8819d5faf5fa1263949053eaf664ed4d8be4c3af18434d265656565353a66696c65736c64363a6c656e677468693530303065343a706174686c31323a615f7072656669782e62696e656564343a61747472313a70363a6c656e67746869363035333665343a706174686c343a2e706164353a3630353336656564363a6c656e67746869373030303065343a706174686c373a6269672e62696e656564343a61747472313a70363a6c656e67746869363130373265343a706174686c343a2e706164353a3631303732656564363a6c656e677468693065343a706174686c393a656d7074792e62696e656564343a61747472313a78363a6c656e67746869313765343a706174686c333a737562383a6e6f74652e747874656564343a61747472313a70363a6c656e67746869363535313965343a706174686c343a2e706164353a363535313965656531323a6d6574612076657273696f6e693265343a6e616d6531323a61726269762d62742d65787431323a7069656365206c656e67746869363535333665363a70696563657338303ac8450299ae2a9d80b2a016b6af5356f99a6a51963a8d05a58798e140a113e13e6bb46749452c17f37ed23283cc713a6a49a8f512762fefe7f0024c9e20e677c18c090c26fa71b3bca4ca6f8f8034fe2e6531323a7069656365206c61796572736433323a41b926eaafd4bf2b0519968895119709aa885dd1af5e15b9450cd0481154c36036343ae610851c36a563bc802c0f83041a54611e11451ce172410999d20c955d7c0a64a89770e909f7139a82393eac04510fff7eb78affe573c224f920fd50f99ac6f46565",
+      "manifest_id": "d3d2add0bbe35bdff053671729da8e8eac7ab6628d7423b528f6fb8406891f79",
+      "content_root": "9accfbcc6eb28b148d45c57f5d9aa3d66bbf6fbb9b7f8378dfb199f58018a3d1",
+      "struct_root": "83c1b271875ab21f9233bb05b7fe4856fd65e9a26cde73d127e605f0c2c8b8fc",
+      "big_file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+      "plans": {
+        "leaf0": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ]
+          },
+          "info_hash_v1": "407fe477feee05ecf18778068ca32e7b11bc8e99",
+          "info_hash_v2": "7a610531143ca4dfafeb16109963ccb1822bdab6927f964ca9e2a19488c5f1b2"
+        },
+        "leaf4": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v1": "407fe477feee05ecf18778068ca32e7b11bc8e99",
+          "info_hash_v2": "7a610531143ca4dfafeb16109963ccb1822bdab6927f964ca9e2a19488c5f1b2"
+        },
+        "all5": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 32768,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 49152,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 32768,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 49152,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v1": "407fe477feee05ecf18778068ca32e7b11bc8e99",
+          "info_hash_v2": "7a610531143ca4dfafeb16109963ccb1822bdab6927f964ca9e2a19488c5f1b2"
+        }
+      },
+      "info_hash_v1": "407fe477feee05ecf18778068ca32e7b11bc8e99",
+      "info_hash_v2": "7a610531143ca4dfafeb16109963ccb1822bdab6927f964ca9e2a19488c5f1b2"
+    },
+    {
+      "id": "lt_hybrid_private",
+      "producer": "libtorrent-rasterbar 2.1.3.0",
+      "kind": "hybrid",
+      "single_file": false,
+      "private": true,
+      "metainfo_only_capable": false,
+      "piece_length": 65536,
+      "torrent_bytes_hex": "64383a616e6e6f756e636534373a68747470733a2f2f707269766174652e6578616d706c652f616e6e6f756e63653f706173736b65793d53454352455431333a6372656174696f6e2064617465693137393833383537393365343a696e666f64393a66696c6520747265656431323a615f7072656669782e62696e64303a64363a6c656e67746869353030306531313a70696563657320726f6f7433323afd1436275dd2e88e049c3b3b38dbfc624c2f8c151bf6418e2e568df322b1fc216565373a6269672e62696e64303a64363a6c656e6774686937303030306531313a70696563657320726f6f7433323a41b926eaafd4bf2b0519968895119709aa885dd1af5e15b9450cd0481154c3606565393a656d7074792e62696e64303a64363a6c656e6774686930656565333a73756264383a6e6f74652e74787464303a64343a61747472313a78363a6c656e6774686931376531313a70696563657320726f6f7433323acbb5db08d67e61ebb8819d5faf5fa1263949053eaf664ed4d8be4c3af18434d265656565353a66696c65736c64363a6c656e677468693530303065343a706174686c31323a615f7072656669782e62696e656564343a61747472313a70363a6c656e67746869363035333665343a706174686c343a2e706164353a3630353336656564363a6c656e67746869373030303065343a706174686c373a6269672e62696e656564343a61747472313a70363a6c656e67746869363130373265343a706174686c343a2e706164353a3631303732656564363a6c656e677468693065343a706174686c393a656d7074792e62696e656564343a61747472313a78363a6c656e67746869313765343a706174686c333a737562383a6e6f74652e747874656564343a61747472313a70363a6c656e67746869363535313965343a706174686c343a2e706164353a363535313965656531323a6d6574612076657273696f6e693265343a6e616d6531323a61726269762d62742d65787431323a7069656365206c656e67746869363535333665363a70696563657338303ac8450299ae2a9d80b2a016b6af5356f99a6a51963a8d05a58798e140a113e13e6bb46749452c17f37ed23283cc713a6a49a8f512762fefe7f0024c9e20e677c18c090c26fa71b3bca4ca6f8f8034fe2e373a707269766174656931656531323a7069656365206c61796572736433323a41b926eaafd4bf2b0519968895119709aa885dd1af5e15b9450cd0481154c36036343ae610851c36a563bc802c0f83041a54611e11451ce172410999d20c955d7c0a64a89770e909f7139a82393eac04510fff7eb78affe573c224f920fd50f99ac6f46565",
+      "manifest_id": "d3d2add0bbe35bdff053671729da8e8eac7ab6628d7423b528f6fb8406891f79",
+      "content_root": "9accfbcc6eb28b148d45c57f5d9aa3d66bbf6fbb9b7f8378dfb199f58018a3d1",
+      "struct_root": "83c1b271875ab21f9233bb05b7fe4856fd65e9a26cde73d127e605f0c2c8b8fc",
+      "big_file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+      "plans": {
+        "leaf0": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ]
+          },
+          "info_hash_v1": "3dbe58829cd656c9be9eb4ef3f8a74782fd81d89",
+          "info_hash_v2": "9b452b75a8860d97eff52b19134ca72d2212923e25675877671d89f1eae62165",
+          "private": true
+        },
+        "leaf4": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v1": "3dbe58829cd656c9be9eb4ef3f8a74782fd81d89",
+          "info_hash_v2": "9b452b75a8860d97eff52b19134ca72d2212923e25675877671d89f1eae62165",
+          "private": true
+        },
+        "all5": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 32768,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 49152,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 32768,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 49152,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v1": "3dbe58829cd656c9be9eb4ef3f8a74782fd81d89",
+          "info_hash_v2": "9b452b75a8860d97eff52b19134ca72d2212923e25675877671d89f1eae62165",
+          "private": true
+        }
+      },
+      "info_hash_v1": "3dbe58829cd656c9be9eb4ef3f8a74782fd81d89",
+      "info_hash_v2": "9b452b75a8860d97eff52b19134ca72d2212923e25675877671d89f1eae62165"
+    },
+    {
+      "id": "lt_hybrid_pos_distinct",
+      "producer": "libtorrent-rasterbar 2.1.3.0",
+      "kind": "hybrid",
+      "single_file": false,
+      "private": false,
+      "metainfo_only_capable": false,
+      "piece_length": 65536,
+      "torrent_bytes_hex": "64383a616e6e6f756e636532363a7564703a2f2f747261636b65722e6578616d706c653a3639363931333a6372656174696f6e2064617465693137393833383537393365343a696e666f64393a66696c65207472656564333a6475706431363a706f735f37306b5f636f70792e62696e64303a64363a6c656e6774686937303030306531313a70696563657320726f6f7433323a23b0b8d56e809c81c403c1fd75095c5b44f2a77066a472f62c5be968d0fa2228656565333a7375626431313a706f735f37306b2e62696e64303a64363a6c656e6774686937303030306531313a70696563657320726f6f7433323a23b0b8d56e809c81c403c1fd75095c5b44f2a77066a472f62c5be968d0fa222865656565353a66696c65736c64363a6c656e67746869373030303065343a706174686c333a64757031363a706f735f37306b5f636f70792e62696e656564343a61747472313a70363a6c656e67746869363130373265343a706174686c343a2e706164353a3631303732656564363a6c656e67746869373030303065343a706174686c333a73756231313a706f735f37306b2e62696e656564343a61747472313a70363a6c656e67746869363130373265343a706174686c343a2e706164353a363130373265656531323a6d6574612076657273696f6e693265343a6e616d6531363a61726269762d62742d6578742d706f7331323a7069656365206c656e67746869363535333665363a70696563657338303a6c7151d45d9ca11c0d5433d12eb4d02fdcf99d3cb6c838e6adeed9e1c03934de0c141795fb16e84c6c7151d45d9ca11c0d5433d12eb4d02fdcf99d3cb6c838e6adeed9e1c03934de0c141795fb16e84c6531323a7069656365206c61796572736433323a23b0b8d56e809c81c403c1fd75095c5b44f2a77066a472f62c5be968d0fa222836343a03dc1336eb8830b273d447bca62f5cbab844a216821b0b7a0999a232121e653fe685a4cf2bad495efee7ae2a697214a9aa225b1c2250bd18c54e4f3f10aa3edd6565",
+      "manifest_id": "99c65d4c6aa8c51f2d63a5b2dcc7346edc239e3461b338d53e880ca4ac6e6a1c",
+      "content_root": "e3eb55d47a229e7d7d03ccfc139d34b61e9fc52d96e67c74c7743f8263cf1256",
+      "struct_root": "c28aa913371063647d1c942d7e5e8fd877c0841815e7753b73fbb90d45ac7c5e",
+      "big_file_root": "7437cf4167e3722ac535dc9d038361aa06d9d1e1ce5baa9c8439258861cf3a1a",
+      "plans": {
+        "leaf0": {
+          "file_root": "7437cf4167e3722ac535dc9d038361aa06d9d1e1ce5baa9c8439258861cf3a1a",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ]
+          },
+          "info_hash_v1": "d0fbe2413028f1e13597e7e3d2a17e908a21a722",
+          "info_hash_v2": "0026d671d0e1dc800149d9a35fdea2a76073df9741ecb9ff68f6642db310a139"
+        },
+        "leaf4": {
+          "file_root": "7437cf4167e3722ac535dc9d038361aa06d9d1e1ce5baa9c8439258861cf3a1a",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v1": "d0fbe2413028f1e13597e7e3d2a17e908a21a722",
+          "info_hash_v2": "0026d671d0e1dc800149d9a35fdea2a76073df9741ecb9ff68f6642db310a139"
+        },
+        "all5": {
+          "file_root": "7437cf4167e3722ac535dc9d038361aa06d9d1e1ce5baa9c8439258861cf3a1a",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 32768,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 49152,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ],
+            "v2": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 32768,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 49152,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v1": "d0fbe2413028f1e13597e7e3d2a17e908a21a722",
+          "info_hash_v2": "0026d671d0e1dc800149d9a35fdea2a76073df9741ecb9ff68f6642db310a139"
+        }
+      },
+      "info_hash_v1": "d0fbe2413028f1e13597e7e3d2a17e908a21a722",
+      "info_hash_v2": "0026d671d0e1dc800149d9a35fdea2a76073df9741ecb9ff68f6642db310a139"
+    },
+    {
+      "id": "tr_v1_multi",
+      "producer": "transmission-create 4.1.4 (a6d907d9ea)",
+      "kind": "v1",
+      "single_file": false,
+      "private": false,
+      "metainfo_only_capable": false,
+      "piece_length": 32768,
+      "torrent_bytes_hex": "64383a616e6e6f756e636532363a7564703a2f2f747261636b65722e6578616d706c653a36393639383a656e636f64696e67353a5554462d38343a696e666f64353a66696c65736c64363a6c656e677468693530303065343a706174686c31323a615f7072656669782e62696e656564363a6c656e67746869373030303065343a706174686c373a6269672e62696e656564363a6c656e677468693065343a706174686c393a656d7074792e62696e656564363a6c656e67746869313765343a706174686c333a737562383a6e6f74652e747874656565343a6e616d6531323a61726269762d62742d65787431323a7069656365206c656e67746869333237363865363a70696563657336303a695fcbb67be767f9fc0a6578acef0601d66eb6d5e5b5a0f0a5541db7b4d2a4c1a709f74a7007e022588c0acc0abf94503c0ca879aa06545870de81d86565",
+      "manifest_id": "7015521ba85a5929b155300ffe2e83f6d669558d29d0d336ec374ca8c9dd207e",
+      "content_root": "9accfbcc6eb28b148d45c57f5d9aa3d66bbf6fbb9b7f8378dfb199f58018a3d1",
+      "struct_root": "83c1b271875ab21f9233bb05b7fe4856fd65e9a26cde73d127e605f0c2c8b8fc",
+      "big_file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+      "plans": {
+        "leaf0": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 5000,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 5000
+              }
+            ]
+          },
+          "info_hash_v1": "b007e61d650672f5ca31d1201d19bd2eeb00750a"
+        },
+        "leaf4": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 9481,
+                "slice_start": 5000,
+                "slice_end": 9464
+              }
+            ]
+          },
+          "info_hash_v1": "b007e61d650672f5ca31d1201d19bd2eeb00750a"
+        },
+        "all5": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 5000,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 9481,
+                "slice_start": 0,
+                "slice_end": 9464
+              }
+            ]
+          },
+          "info_hash_v1": "b007e61d650672f5ca31d1201d19bd2eeb00750a"
+        }
+      },
+      "info_hash_v1": "b007e61d650672f5ca31d1201d19bd2eeb00750a"
+    },
+    {
+      "id": "tr_v1_single",
+      "producer": "transmission-create 4.1.4 (a6d907d9ea)",
+      "kind": "v1",
+      "single_file": true,
+      "private": false,
+      "metainfo_only_capable": false,
+      "piece_length": 32768,
+      "torrent_bytes_hex": "64383a616e6e6f756e636532363a7564703a2f2f747261636b65722e6578616d706c653a36393639383a656e636f64696e67353a5554462d38343a696e666f64363a6c656e67746869373030303065343a6e616d65373a6269672e62696e31323a7069656365206c656e67746869333237363865363a70696563657336303a11ac71ae556eb738337ad9d5bdf4c94360843c0b11ac71ae556eb738337ad9d5bdf4c94360843c0bd8871a93331c86a992172cb5ca6970f0731c1f316565",
+      "manifest_id": "c19b5482945cb7b163c7d0981b3ca4017f3fdf25b793e355c810c28405c0f37f",
+      "content_root": "6ef00a7487bf944bdbd49ae3b44140173442b3c299c1809d36b86a8b855f8c39",
+      "struct_root": "25205d86b062cbca2b76bb18664b1646e7ae5dd4ef2e91145e545f0daf703da8",
+      "big_file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+      "plans": {
+        "leaf0": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              }
+            ]
+          },
+          "info_hash_v1": "81d374fff99a00d3e73dee1f2d9e89d39d4418ac"
+        },
+        "leaf4": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v1": "81d374fff99a00d3e73dee1f2d9e89d39d4418ac"
+        },
+        "all5": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 4464,
+                "slice_start": 0,
+                "slice_end": 4464
+              }
+            ]
+          },
+          "info_hash_v1": "81d374fff99a00d3e73dee1f2d9e89d39d4418ac"
+        }
+      },
+      "info_hash_v1": "81d374fff99a00d3e73dee1f2d9e89d39d4418ac"
+    },
+    {
+      "id": "tr_v1_private",
+      "producer": "transmission-create 4.1.4 (a6d907d9ea)",
+      "kind": "v1",
+      "single_file": false,
+      "private": true,
+      "metainfo_only_capable": false,
+      "piece_length": 32768,
+      "torrent_bytes_hex": "64383a616e6e6f756e636534373a68747470733a2f2f707269766174652e6578616d706c652f616e6e6f756e63653f706173736b65793d534543524554383a656e636f64696e67353a5554462d38343a696e666f64353a66696c65736c64363a6c656e677468693530303065343a706174686c31323a615f7072656669782e62696e656564363a6c656e67746869373030303065343a706174686c373a6269672e62696e656564363a6c656e677468693065343a706174686c393a656d7074792e62696e656564363a6c656e67746869313765343a706174686c333a737562383a6e6f74652e747874656565343a6e616d6531323a61726269762d62742d65787431323a7069656365206c656e67746869333237363865363a70696563657336303a695fcbb67be767f9fc0a6578acef0601d66eb6d5e5b5a0f0a5541db7b4d2a4c1a709f74a7007e022588c0acc0abf94503c0ca879aa06545870de81d8373a707269766174656931656565",
+      "manifest_id": "7015521ba85a5929b155300ffe2e83f6d669558d29d0d336ec374ca8c9dd207e",
+      "content_root": "9accfbcc6eb28b148d45c57f5d9aa3d66bbf6fbb9b7f8378dfb199f58018a3d1",
+      "struct_root": "83c1b271875ab21f9233bb05b7fe4856fd65e9a26cde73d127e605f0c2c8b8fc",
+      "big_file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+      "plans": {
+        "leaf0": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 1,
+          "expected_bytes": 16384,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 5000,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 5000
+              }
+            ]
+          },
+          "info_hash_v1": "1a8733236ca80c128cc8f3dae22bf81e0637aeaa",
+          "private": true
+        },
+        "leaf4": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 4,
+          "leaf_count": 1,
+          "expected_bytes": 4464,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 9481,
+                "slice_start": 5000,
+                "slice_end": 9464
+              }
+            ]
+          },
+          "info_hash_v1": "1a8733236ca80c128cc8f3dae22bf81e0637aeaa",
+          "private": true
+        },
+        "all5": {
+          "file_root": "95a5b0f030a4543d507bfd3dbdc05ba87f145cfdc3f983df0c5f9152515c6ca2",
+          "file_length": 70000,
+          "leaf_index": 0,
+          "leaf_count": 5,
+          "expected_bytes": 70000,
+          "plans": {
+            "v1": [
+              {
+                "piece_index": 0,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 5000,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 0,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 0,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 1,
+                "begin": 16384,
+                "block_len": 16384,
+                "slice_start": 0,
+                "slice_end": 16384
+              },
+              {
+                "piece_index": 2,
+                "begin": 0,
+                "block_len": 9481,
+                "slice_start": 0,
+                "slice_end": 9464
+              }
+            ]
+          },
+          "info_hash_v1": "1a8733236ca80c128cc8f3dae22bf81e0637aeaa",
+          "private": true
+        }
+      },
+      "info_hash_v1": "1a8733236ca80c128cc8f3dae22bf81e0637aeaa"
+    }
+  ]
+}
